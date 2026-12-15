@@ -1,0 +1,19 @@
+name: Diagnosticar fontes oficiais de votações e presença
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 12 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Verificar estrutura das fontes oficiais
+        run: python scripts/probe_votacoes_presenca.py
