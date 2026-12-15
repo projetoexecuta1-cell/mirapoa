@@ -1,8 +1,8 @@
 {
   "source": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes",
   "collected_at": "2026-12-15",
-  "period": "Registros visíveis na primeira página da consulta oficial em 15/12/2026; não representa o histórico completo.",
-  "count": 12,
+  "period": "Captura manual das páginas 1 e 2 da consulta oficial (20 registros por página); não representa o histórico completo. Página 2 consultada em 15/12/2026.",
+  "count": 32,
   "records": [
     {
       "date": "29/03/2027 10:00",
@@ -99,7 +99,167 @@
       "proponent": "Verª Karen Santos",
       "status": "Futura",
       "document": "Pauta publicada na página oficial"
+    },
+    {
+      "date": "07/12/2026 10:00",
+      "committee": "CPI Emendas da Saúde",
+      "title": "2ª Reunião CPI das Emendas da Saúde — votação do plano de trabalho e aprovação de requerimentos",
+      "proponent": "Ver. Ramiro Rosário, Presidente da CPI",
+      "status": "Realizada conforme data listada; ata não validada",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "03/12/2026 09:30",
+      "committee": "CECE",
+      "title": "43ª Reunião Extraordinária — Calendário da Educação Infantil do ano 2027",
+      "proponent": "Fórum Municipal dos Direitos da Criança e do Adolescente",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "01/12/2026 14:00",
+      "committee": "CECE",
+      "title": "42ª Reunião Ordinária — Protocolo de segurança dos Conselheiros Tutelares",
+      "proponent": "Verª Grazi Oliveira",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "01/12/2026 14:00",
+      "committee": "CECE",
+      "title": "42ª Reunião Ordinária — Protocolo de segurança dos Conselheiros Tutelares (registro duplicado na listagem)",
+      "proponent": "Verª Grazi Oliveira",
+      "status": "Registro duplicado na fonte; mantido e sinalizado",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "01/12/2026 14:00",
+      "committee": "CEDECONDH",
+      "title": "43ª Reunião Ordinária — Em briga de marido e mulher, se mete a colher",
+      "proponent": "Ver. Vera Armando",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "01/12/2026 10:00",
+      "committee": "CUTHAB",
+      "title": "43ª Reunião Ordinária — Moradores do Rincão da Lagoa reivindicam melhorias",
+      "proponent": "Ver. José Freitas",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "01/12/2026 10:00",
+      "committee": "COSMAM",
+      "title": "41ª Reunião Ordinária — HIV/AIDS em Porto Alegre",
+      "proponent": "Vereadora Atena",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "30/11/2026 10:00",
+      "committee": "CPI Emendas da Saúde",
+      "title": "CPI das Emendas da Saúde — apresentação e votação do plano de trabalho; aprovação de requerimentos",
+      "proponent": "Ver. Ramiro Rosário",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "30/11/2026 10:00",
+      "committee": "CPI do SAMU",
+      "title": "Reunião de instalação e eleição do vice-presidente e relator",
+      "proponent": "Ver. Roberto Robaina",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "27/11/2026 10:00",
+      "committee": "COSMAM",
+      "title": "41ª Reunião Extraordinária — CER do Hospital Santa Ana",
+      "proponent": "COSMAM",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "26/11/2026 14:00",
+      "committee": "CECE",
+      "title": "41ª Reunião Extraordinária — Apoio às estruturas e reformas das Escolas de Samba",
+      "proponent": "Verª Grazi Oliveira e Verª Cláudia Araújo",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "26/11/2026 14:00",
+      "committee": "CECE",
+      "title": "41ª Reunião Extraordinária — Apoio às estruturas e reformas das Escolas de Samba (registro duplicado na listagem)",
+      "proponent": "Verª Grazi Oliveira e Verª Cláudia Araújo",
+      "status": "Registro duplicado na fonte; mantido e sinalizado",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "25/11/2026 13:30",
+      "committee": "CPI Emendas da Saúde",
+      "title": "Reunião de instalação e eleição de vice-presidente e relator",
+      "proponent": "Ver. Ramiro Rosário",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "17/11/2026 14:00",
+      "committee": "CECE",
+      "title": "39ª Reunião Ordinária — Utilização de câmeras nas escolas exclusivas de Educação Infantil",
+      "proponent": "Verª Mariana Lescano",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "17/11/2026 10:00",
+      "committee": "COSMAM",
+      "title": "39ª Reunião Ordinária — Estágio das obras de unidades de saúde",
+      "proponent": "Vereador Aldacir Oliboni",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "17/11/2026 10:00",
+      "committee": "CUTHAB",
+      "title": "41ª Reunião Ordinária — Política de ocupação do espaço público e concessões de bancas de jornais",
+      "proponent": "Ver. Pedro Ruas",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "10/11/2026 14:00",
+      "committee": "CECE",
+      "title": "Visita à EMEF Vila Monte Cristo",
+      "proponent": "Verª Mariana Lescano",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "10/11/2026 10:00",
+      "committee": "CUTHAB",
+      "title": "40ª Reunião Ordinária — Retorno sobre a situação do transporte público da Restinga",
+      "proponent": "Ver. José Freitas",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "10/11/2026 10:00",
+      "committee": "COSMAM",
+      "title": "38ª Reunião Ordinária — Novembro Azul",
+      "proponent": "Verª Cláudia Araújo",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
+    },
+    {
+      "date": "03/11/2026 10:00",
+      "committee": "COSMAM",
+      "title": "37ª Reunião Ordinária — Saúde da População Negra",
+      "proponent": "Vereadora Atena Roveda",
+      "status": "Registro histórico; realização não confirmada por ata",
+      "document": "https://www.camarapoa.rs.gov.br/reunioes_de_comissoes?page=2"
     }
   ],
-  "notice": "Captura manual dos registros visíveis na primeira página da fonte oficial. Datas e classificação refletem a página consultada; reunião futura ou pauta publicada não comprovam realização."
+  "notice": "A fonte oficial apresenta registros de reuniões e pautas. Datas passadas não comprovam realização efetiva sem ata ou registro correspondente. Duplicidades visíveis na listagem foram mantidas e sinalizadas, sem deduplicação presumida."
 }
