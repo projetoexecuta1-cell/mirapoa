@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
+      - name: Testar parser de cadastro
+        run: python3 -m unittest discover -s tests -v
       - name: Coletar lista oficial com minimização de dados
         run: python3 scripts/coletar_vereadores.py
       - name: Publicar somente se houver alteração
