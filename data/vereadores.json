@@ -219,7 +219,7 @@
       "party": "PSDB",
       "list_section": "lista_principal",
       "replacing": "Marcelo Bernardi",
-      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores/matheus-xavier-cca60e34-01f0-4ee7-ac14-81fedd810bcf"
     },
     {
       "name": "Mauro Pinheiro",
@@ -350,30 +350,43 @@
       "party": "PSOL",
       "list_section": "licenca",
       "replacing": null,
-      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores/atena-roveda",
+      "photo_url": "https://www.camarapoa.rs.gov.br/site/vereadores/198/thumb/VerAtena.jpg",
+      "photo_source": "Perfil individual oficial da Câmara Municipal de Porto Alegre",
+      "photo_verified": true
     },
     {
       "name": "Comandante Nádia",
       "party": "PL",
       "list_section": "licenca",
       "replacing": null,
-      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores/comandante-nadia-63dd9134-bba5-47f7-91ba-9c91e5745edd",
+      "photo_url": "https://www.camarapoa.rs.gov.br/site/vereadores/199/thumb/comandante_nadia.jpg",
+      "photo_source": "Perfil individual oficial da Câmara Municipal de Porto Alegre",
+      "photo_verified": true
     },
     {
       "name": "Marcelo Bernardi",
       "party": "PSDB",
       "list_section": "licenca",
       "replacing": null,
-      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores/marcelo-bernardi",
+      "photo_url": "https://www.camarapoa.rs.gov.br/site/vereadores/211/thumb/vermarcelo.jpg",
+      "photo_source": "Perfil individual oficial da Câmara Municipal de Porto Alegre",
+      "photo_verified": true
     },
     {
       "name": "Natasha Ferreira",
       "party": "PT",
       "list_section": "licenca",
       "replacing": null,
-      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores/natasha-ferreira-c8b10774-4b6d-467b-8936-2ef1644826ca",
+      "photo_url": "https://www.camarapoa.rs.gov.br/site/vereadores/216/thumb/VerNatasha.jpg",
+      "photo_source": "Perfil individual oficial da Câmara Municipal de Porto Alegre",
+      "photo_verified": true
     }
   ],
   "notice": "Fotografias obtidas dos perfis individuais oficiais da Câmara Municipal de Porto Alegre. Registros sem fotografia confirmada permanecem sem imagem.",
-  "photo_capture_date": "2026-12-15"
+  "photo_capture_date": "2026-12-15",
+  "photo_notice": "Fotografias extraídas dos perfis individuais oficiais da Câmara Municipal de Porto Alegre. Quando o perfil não fornece fotografia individual identificável, a lista mantém apenas o nome."
 }
