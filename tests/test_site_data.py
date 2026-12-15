@@ -25,7 +25,7 @@ class PublicDataTests(unittest.TestCase):
             elif isinstance(value, list):
                 for index, child in enumerate(value):
                     walk(child, f"{path}[{index}]")
-        for name in ("vereadores.json", "projetos.json", "comissoes.json"):
+        for name in ("vereadores.json", "projetos.json", "comissoes.json", "votacoes.json"):
             with self.subTest(base=name):
                 walk(load(name))
 
@@ -74,8 +74,15 @@ class PublicDataTests(unittest.TestCase):
             self.assertEqual(parsed.hostname, "www.camarapoa.rs.gov.br")
             self.assertTrue(record.get("photo_verified"), record["name"])
 
-    def test_unintegrated_modules_do_not_publish_fake_rows(self):
-        for name in ("votacoes.json", "presenca.json", "despesas.json"):
+    def test_imported_vote_csv_is_valid_and_other_modules_remain_empty(self):
+        data = load("votacoes.json")
+        self.assertEqual(data["count"], len(data["records"]))
+        self.assertEqual(data["count"], 35)
+        self.assertEqual({r["voting_id"] for r in data["records"]}, {"18983"})
+        self.assertEqual(sum(r["vote"] == "Sim" for r in data["records"]), 20)
+        self.assertEqual(sum(r["vote"] == "Não" for r in data["records"]), 9)
+        self.assertEqual(sum(r["vote"] == "Não votou" for r in data["records"]), 3)
+        for name in ("presenca.json", "despesas.json"):
             self.assertFalse((ROOT / "data" / name).exists(),
                              f"{name} só deve existir após extração validada")
 
