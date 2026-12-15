@@ -10,7 +10,9 @@
       "proposition": "Institui o Selo Empresa Amiga do Cuidado, destinado a reconhecer...",
       "author": "Ver. Giovani Culau e Coletivo",
       "status": "Não informado na listagem resumida",
-      "updated_at": "19/08/2026 08:30"
+      "updated_at": "19/08/2026 08:30",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141242",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 00060/24 — PLL 034/24",
@@ -18,7 +20,9 @@
       "proposition": "Estabelece a disponibilização gratuita de testes rápidos para o...",
       "author": "Ver. Aldacir Oliboni",
       "status": "Não informado na listagem resumida",
-      "updated_at": "26/11/2026 16:04"
+      "updated_at": "26/11/2026 16:04",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/139832",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 00660/25 — PLL 284/25",
@@ -26,7 +30,9 @@
       "proposition": "Institui campanha de conscientização sobre os riscos de vícios...",
       "author": "Ver. Giovani Culau e outros",
       "status": "Não informado na listagem resumida",
-      "updated_at": "28/10/2026 08:30"
+      "updated_at": "28/10/2026 08:30",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141255",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 01037/25 — PLCE 019/25",
@@ -34,7 +40,9 @@
       "proposition": "Institui o Plano Diretor Urbano Sustentável do Município de Porto Alegre",
       "author": "Governo Municipal",
       "status": "Não informado na listagem resumida",
-      "updated_at": "09/09/2026 17:34"
+      "updated_at": "09/09/2026 17:34",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141633",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 00947/25 — PLCL 034/25",
@@ -42,7 +50,9 @@
       "proposition": "Institui o Programa Municipal Obra Incentivada no Município de...",
       "author": "Ver. Jessé Sangalli",
       "status": "Não informado na listagem resumida",
-      "updated_at": "04/11/2026 08:30"
+      "updated_at": "04/11/2026 08:30",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141542",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 00930/25 — PLL 429/25",
@@ -50,7 +60,9 @@
       "proposition": "Dispõe sobre o estabelecimento de diretrizes, programas e ações...",
       "author": "Jonas Reis",
       "status": "Não informado na listagem resumida",
-      "updated_at": "15/06/2026 18:00"
+      "updated_at": "15/06/2026 18:00",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141525",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 00923/25 — PLL 422/25",
@@ -58,7 +70,9 @@
       "proposition": "Altera a ementa e o caput do art. 1º da Lei nº 13.681, de 20 de...",
       "author": "Ver. José Freitas",
       "status": "Não informado na listagem resumida",
-      "updated_at": "22/10/2026 15:56"
+      "updated_at": "22/10/2026 15:56",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141518",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 00951/25 — PLL 439/25",
@@ -66,7 +80,9 @@
       "proposition": "Inclui inc. XXXII e § 11 no caput do art. 37 da Lei nº 13.956, de...",
       "author": "Ver.ª Juliana de Souza",
       "status": "Não informado na listagem resumida",
-      "updated_at": "26/08/2026 10:20"
+      "updated_at": "26/08/2026 10:20",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141546",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 01149/25 — PLL 554/25",
@@ -74,7 +90,9 @@
       "proposition": "Institui o Programa Municipal de Alimentação Escolar Saudável...",
       "author": "Verª Juliana de Souza",
       "status": "Não informado na listagem resumida",
-      "updated_at": "14/09/2026 08:30"
+      "updated_at": "14/09/2026 08:30",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141745",
+      "official_url_type": "Página oficial do processo legislativo"
     },
     {
       "number": "PROC. 01230/25 — PLL 603/25",
@@ -82,8 +100,10 @@
       "proposition": "Estabelece a reserva do percentual mínimo de 20% (vinte por cento)...",
       "author": "Ver. Mauro Pinheiro e Ver.ª ...",
       "status": "Não informado na listagem resumida",
-      "updated_at": "26/10/2026 08:30"
+      "updated_at": "26/10/2026 08:30",
+      "official_url": "https://www.camarapoa.rs.gov.br/processos/141826",
+      "official_url_type": "Página oficial do processo legislativo"
     }
   ],
-  "notice": "Captura manual da seção de 10 projetos mais acessados exibida na página oficial consultada. Ementas resumidas aparecem truncadas na listagem. Não interpretar como lista completa nem como situação atual do processo."
+  "notice": "Cada registro possui link direto para a página oficial do processo na Câmara Municipal de Porto Alegre, onde estão disponíveis identificação, documentos e tramitações conforme a publicação institucional."
 }
