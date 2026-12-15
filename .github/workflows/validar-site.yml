@@ -5,6 +5,7 @@ on:
     paths:
       - '*.html'
       - 'data/**'
+      - 'tests/**'
       - 'scripts/validate_site.py'
       - '.github/workflows/validar-site.yml'
   pull_request:
