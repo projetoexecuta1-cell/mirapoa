@@ -24,7 +24,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 24px}.foo
 <header><div class="wrap top">
 <a class="brand" href="#" aria-label="MiraPOA início"><span class="logo">◎</span><span>MiraPOA</span></a>
 <nav class="nav" id="nav" aria-label="Navegação principal">
-<a class="active" href="#inicio">Início</a><a href="painel.html">Acompanhe</a><a href="#metodologia">Como funciona</a><a href="#sobre">Sobre</a>
+<a class="active" href="#inicio">Início</a><a href="painel.html">Acompanhe</a><a href="metodologia.html">Metodologia</a><a href="#sobre">Sobre</a>
 </nav>
 <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
 </div></header>
@@ -50,7 +50,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 24px}.foo
 <section class="panel" id="metodologia"><h2>Como o MiraPOA trabalha</h2><p>O objetivo é transformar registros públicos em informação acessível, verificável e compreensível.</p><div class="steps"><div class="step"><b>1. Coleta</b><span>Busca de informações em fontes oficiais e documentos públicos.</span></div><div class="step"><b>2. Validação</b><span>Conferência de origem, período, integridade e contexto dos registros.</span></div><div class="step"><b>3. Publicação</b><span>Apresentação organizada, com histórico e indicação das fontes.</span></div></div></section>
 <section class="panel" id="sobre"><h2>Sobre o MiraPOA</h2><p>Uma iniciativa popular independente para ampliar o acesso da população às informações sobre a atividade da Câmara Municipal de Porto Alegre.</p></section>
 </main>
-<footer><div class="wrap"><div class="foot"><div><div class="foot-brand">MiraPOA</div><p>A Câmara sob o olhar do cidadão.</p></div><div class="disclaimer"><strong>Aviso institucional</strong><p>O MiraPOA é uma iniciativa popular independente, sem qualquer vínculo institucional, administrativo ou político com a Câmara Municipal de Porto Alegre ou com a Prefeitura Municipal de Porto Alegre.</p><p>As informações serão organizadas a partir de fontes públicas identificadas. A publicação de dados respeitará a privacidade, sem exposição de documentos pessoais, contatos privados ou informações pessoais desnecessárias.</p></div></div><div class="copy"><span>© <span id="year"></span> MiraPOA — Todos os direitos reservados.</span><span>Transparência pública • Independência • Privacidade</span></div></div></footer>
+<footer><div class="wrap"><div class="foot"><div><div class="foot-brand">MiraPOA<br><a href="metodologia.html">Metodologia e fontes</a></div><p>A Câmara sob o olhar do cidadão.</p></div><div class="disclaimer"><strong>Aviso institucional</strong><p>O MiraPOA é uma iniciativa popular independente, sem qualquer vínculo institucional, administrativo ou político com a Câmara Municipal de Porto Alegre ou com a Prefeitura Municipal de Porto Alegre.</p><p>As informações serão organizadas a partir de fontes públicas identificadas. A publicação de dados respeitará a privacidade, sem exposição de documentos pessoais, contatos privados ou informações pessoais desnecessárias.</p></div></div><div class="copy"><span>© <span id="year"></span> MiraPOA — Todos os direitos reservados.</span><span>Transparência pública • Independência • Privacidade</span></div></div></footer>
 <script>
 const menu=document.getElementById('menu'),nav=document.getElementById('nav');
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'✕':'☰'});
