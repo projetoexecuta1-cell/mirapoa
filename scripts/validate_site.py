@@ -54,6 +54,13 @@ def main():
             ok = fail(f"{data_file.relative_to(ROOT)}: fonte fora da lista institucional: {source}") and ok
         if data.get("count") != len(data["records"]):
             ok = fail(f"{data_file.relative_to(ROOT)}: count não corresponde ao número de registros") and ok
+        for index, record in enumerate(data["records"]):
+            for field in ("official_url", "photo_url", "profile_url", "listing_url"):
+                value = record.get(field) if isinstance(record, dict) else None
+                if value:
+                    parsed = urlparse(value)
+                    if parsed.scheme != "https" or parsed.hostname not in ALLOWED_HOSTS:
+                        ok = fail(f"{data_file.relative_to(ROOT)} registro {index}: {field} fora dos domínios oficiais: {value}") and ok
     if ok:
         print(f"OK: {len(html_files)} páginas HTML e bases JSON validadas.")
         print("Bases opcionais ausentes são tratadas como integrações pendentes, não como erro.")
