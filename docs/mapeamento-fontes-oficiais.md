@@ -184,3 +184,10 @@ No detalhe de votação foi encontrado um link explícito “Ver registros de pr
 - `painel.html`: navegação para os módulos e fontes oficiais.
 
 As páginas de consulta não representam integração de dados. A coleta automática de cada módulo depende de validação de conectividade, paginação, campos, período e cobertura da fonte oficial.
+
+
+## Despesas e gastos por favorecido
+
+- Consulta oficial localizada: https://transparencia.camarapoa.rs.gov.br/despesas/gastos_por_favorecido
+- Status: endereço institucional identificado; extração e semântica dos campos ainda precisam ser validadas antes da publicação de valores no MiraPOA.
+- O diagnóstico automático também verificará o acesso e a estrutura dessa página. Não utilizar dados de portais de terceiros para completar a base.
