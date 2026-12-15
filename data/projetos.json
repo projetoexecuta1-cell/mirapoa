@@ -1,0 +1,89 @@
+{
+  "source": "https://www.camarapoa.rs.gov.br/projetos",
+  "collected_at": "2026-12-15T09:38:00-03:00",
+  "period": "Amostra da seção '10 Projetos Mais Acessados' da página oficial; não representa o universo completo de proposições.",
+  "count": 10,
+  "records": [
+    {
+      "number": "PROC. 00647/25 — PLL 277/25",
+      "type": "PLL",
+      "proposition": "Institui o Selo Empresa Amiga do Cuidado, destinado a reconhecer...",
+      "author": "Ver. Giovani Culau e Coletivo",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "19/08/2026 08:30"
+    },
+    {
+      "number": "PROC. 00060/24 — PLL 034/24",
+      "type": "PLL",
+      "proposition": "Estabelece a disponibilização gratuita de testes rápidos para o...",
+      "author": "Ver. Aldacir Oliboni",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "26/11/2026 16:04"
+    },
+    {
+      "number": "PROC. 00660/25 — PLL 284/25",
+      "type": "PLL",
+      "proposition": "Institui campanha de conscientização sobre os riscos de vícios...",
+      "author": "Ver. Giovani Culau e outros",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "28/10/2026 08:30"
+    },
+    {
+      "number": "PROC. 01037/25 — PLCE 019/25",
+      "type": "PLCE",
+      "proposition": "Institui o Plano Diretor Urbano Sustentável do Município de Porto Alegre",
+      "author": "Governo Municipal",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "09/09/2026 17:34"
+    },
+    {
+      "number": "PROC. 00947/25 — PLCL 034/25",
+      "type": "PLCL",
+      "proposition": "Institui o Programa Municipal Obra Incentivada no Município de...",
+      "author": "Ver. Jessé Sangalli",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "04/11/2026 08:30"
+    },
+    {
+      "number": "PROC. 00930/25 — PLL 429/25",
+      "type": "PLL",
+      "proposition": "Dispõe sobre o estabelecimento de diretrizes, programas e ações...",
+      "author": "Jonas Reis",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "15/06/2026 18:00"
+    },
+    {
+      "number": "PROC. 00923/25 — PLL 422/25",
+      "type": "PLL",
+      "proposition": "Altera a ementa e o caput do art. 1º da Lei nº 13.681, de 20 de...",
+      "author": "Ver. José Freitas",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "22/10/2026 15:56"
+    },
+    {
+      "number": "PROC. 00951/25 — PLL 439/25",
+      "type": "PLL",
+      "proposition": "Inclui inc. XXXII e § 11 no caput do art. 37 da Lei nº 13.956, de...",
+      "author": "Ver.ª Juliana de Souza",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "26/08/2026 15:56"
+    },
+    {
+      "number": "PROC. 01149/25 — PLL 554/25",
+      "type": "PLL",
+      "proposition": "Institui o Programa Municipal de Alimentação Escolar Saudável...",
+      "author": "Verª Juliana de Souza",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "14/09/2026 08:30"
+    },
+    {
+      "number": "PROC. 01230/25 — PLL 603/25",
+      "type": "PLL",
+      "proposition": "Estabelece a reserva do percentual mínimo de 20% (vinte por cento)...",
+      "author": "Ver. Mauro Pinheiro e Ver.ª ...",
+      "status": "Não informado na listagem resumida",
+      "updated_at": "26/10/2026 08:30"
+    }
+  ],
+  "notice": "Captura manual da seção de 10 projetos mais acessados exibida na página oficial consultada. Ementas resumidas aparecem truncadas na listagem. Não interpretar como lista completa nem como situação atual do processo."
+}
