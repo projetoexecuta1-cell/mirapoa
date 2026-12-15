@@ -1,0 +1,282 @@
+{
+  "source": "https://www.camarapoa.rs.gov.br/vereadores",
+  "collected_at": "2026-12-15T09:38:00-03:00",
+  "collection_method": "captura_manual_da_pagina_oficial_consultada",
+  "count": 39,
+  "records": [
+    {
+      "name": "Aldacir Oliboni",
+      "party": "PT",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Alexandre Bublitz",
+      "party": "PT",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Carlo Carotenuto",
+      "party": "Republicanos",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Cláudia Araújo",
+      "party": "PSD",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Coronel Ustra",
+      "party": "PL",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Erick Dênil",
+      "party": "PCdoB",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Fernanda Barth",
+      "party": "PL",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Gilson Padeiro",
+      "party": "PSDB",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Giovane Byl",
+      "party": "PODE",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Giovani Culau e Coletivo",
+      "party": "PCdoB",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Grazi Oliveira",
+      "party": "PSOL",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Hamilton Sossmeier",
+      "party": "PODE",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Idenir Cecchim",
+      "party": "MDB",
+      "list_section": "lista_principal",
+      "replacing": "Rafael Fleck",
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Jessé Sangalli",
+      "party": "PL",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Jonas Reis",
+      "party": "PT",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "José Freitas",
+      "party": "Republicanos",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Juliana de Souza",
+      "party": "PT",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Karen Santos",
+      "party": "PSOL",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Márcio Bins Ely",
+      "party": "PDT",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Marcos Felipi",
+      "party": "PP",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Mariana Lescano",
+      "party": "PP",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Matheus Xavier",
+      "party": "PSDB",
+      "list_section": "lista_principal",
+      "replacing": "Marcelo Bernardi",
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Mauro Pinheiro",
+      "party": "PP",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Moisés Barboza",
+      "party": "PSDB",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Pedro Ruas",
+      "party": "PSOL",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Professor Tovi",
+      "party": "Republicanos",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Professor Vitorino",
+      "party": "MDB",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Psicóloga Tanise Sabino",
+      "party": "MDB",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Rafael Fleck",
+      "party": "MDB",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Ramiro Rosário",
+      "party": "NOVO",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Roberto Robaina",
+      "party": "PSOL",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Tiago Albrecht",
+      "party": "NOVO",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Vera Armando",
+      "party": "PP",
+      "list_section": "lista_principal",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Jane Pilar",
+      "party": "PT",
+      "list_section": "lista_principal",
+      "replacing": "Natasha Ferreira",
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Paulo Brack",
+      "party": "PSOL",
+      "list_section": "lista_principal",
+      "replacing": "Atena",
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Atena",
+      "party": "PSOL",
+      "list_section": "licenca",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Comandante Nádia",
+      "party": "PL",
+      "list_section": "licenca",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Marcelo Bernardi",
+      "party": "PSDB",
+      "list_section": "licenca",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    },
+    {
+      "name": "Natasha Ferreira",
+      "party": "PT",
+      "list_section": "licenca",
+      "replacing": null,
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+    }
+  ],
+  "notice": "Retrato da página oficial consultada em 15/12/2026. Os links direcionam à listagem oficial; não representa histórico completo de mandatos. Atualização automática depende de conectividade do executor com o domínio oficial."
+}
