@@ -57,3 +57,69 @@ Se a API responder, a extração deverá aplicar allowlist de campos públicos n
 ## Limitações deste levantamento
 
 As páginas dinâmicas podem carregar dados por JavaScript e não expor toda a estrutura na visualização textual. A existência de uma página ou rota não prova que haja API pública estável. Cada fonte deve ser validada por teste automatizado antes de ser integrada.
+
+
+## Aprofundamento: vereadores, perfis e processos (14/12/2026)
+
+### Lista de vereadores
+URL: https://www.camarapoa.rs.gov.br/vereadores
+
+A página lista parlamentares com nome parlamentar, partido e, em alguns casos, a indicação textual de substituição de outro vereador. Mantém uma seção separada intitulada “Atualmente em Licença”. Na consulta realizada, foram exibidos nomes de titulares, substitutos e licenciados na mesma página.
+
+**Implicação para o modelo de dados:** não tratar a lista como uma tabela simples de “vereadores ativos”. É necessário modelar:
+- pessoa parlamentar;
+- partido informado na página;
+- condição no momento da coleta (em exercício, substituindo, em licença, quando explicitamente indicado);
+- parlamentar substituído, quando indicado;
+- intervalo de exercício, somente quando houver datas oficiais disponíveis.
+
+A listagem consultada não mostrou datas de início/fim das substituições. Não inferir esses períodos apenas pela presença na lista.
+
+### Perfil individual
+Exemplo examinado: https://www.camarapoa.rs.gov.br/vereadores/aldacir-oliboni
+
+Campos/áreas observados:
+- nome parlamentar e partido;
+- fotografia institucional;
+- biografia e texto de apresentação;
+- abas/áreas de perfil, projetos e notícias;
+- lista paginada de registros associados ao parlamentar.
+
+O perfil também publica e-mail e telefones institucionais do gabinete. **Esses campos serão deliberadamente excluídos da base do MiraPOA**, conforme a política de minimização de dados definida para o projeto.
+
+O texto biográfico informa que é de responsabilidade do vereador e/ou gabinete. Portanto, o MiraPOA deve identificá-lo como apresentação institucional fornecida pelo gabinete, não como verificação independente.
+
+Na amostra examinada, o perfil exibiu 1.141 registros associados, com diferentes tipos identificáveis nos títulos (PLL, REQ, PR, IND, PELO etc.). Isso demonstra que a área não deve ser rotulada genericamente como “projetos de lei”: é necessário classificar cada tipo de proposição conforme o código oficial exibido.
+
+### Detalhe de processo
+Exemplo examinado: https://www.camarapoa.rs.gov.br/processos/141242
+
+Campos observados:
+- número do processo e espécie/tipo da proposição;
+- número de protocolo administrativo;
+- ementa;
+- data de abertura;
+- autoria;
+- situação;
+- situação plenária;
+- localização atual;
+- data da última tramitação;
+- documentos anexos;
+- área/aba de votações;
+- histórico de tramitações com setor, chegada, saída e situação.
+
+A tela apresenta cabeçalhos para votação (data, título, sim, não, abstenções e resultado), mas na amostra consultada não foram exibidas linhas de votação. A presença do cabeçalho não prova que todos os processos tenham votação registrada nem que os votos individuais estejam disponíveis nessa tela.
+
+### Limitações e riscos confirmados
+1. A lista de vereadores é um retrato da página no momento da coleta; não fornece, na amostra visível, histórico temporal completo de exercício.
+2. Perfis individuais podem misturar proposições de naturezas diferentes. A classificação deve preservar a sigla/tipo oficial.
+3. Biografias são conteúdo de apresentação de autoria do gabinete/vereador.
+4. Dados de contato institucional existentes na página não serão armazenados pelo MiraPOA.
+5. O histórico de tramitação não deve ser confundido com votação nominal.
+6. A ausência de uma linha de votação não deve ser convertida em zero votos ou “não votou”.
+
+### Próxima validação prioritária
+- Examinar os detalhes de votação nominais e verificar se cada voto individual está ligado a uma votação/processo e a um parlamentar identificável.
+- Testar paginação e filtros das listas de vereadores e processos.
+- Mapear a fonte oficial de presença por sessão; não usar pronunciamento como substituto de presença.
+- Identificar exportações oficiais de despesas no Portal Transparência.
