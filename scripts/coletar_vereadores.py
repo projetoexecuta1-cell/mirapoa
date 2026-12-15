@@ -3,14 +3,19 @@
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 import json
 import re
+import socket
+import time
 
 SOURCE = "https://www.camarapoa.rs.gov.br/vereadores"
 OUTPUT = Path("data/vereadores.json")
 PROFILE = re.compile(r"^/vereadores/[a-z0-9-]+/?$", re.I)
-RECORD = re.compile(r"^(.*?)\s*\(([^()]*)\)\s*(?:Substituindo\s+(.*))?$", re.I)
+RECORD = re.compile(r"^(.*?)\\s*\\(([^()]*)\\)\\s*(?:Substituindo\\s+(.*))?$", re.I)
+MAX_ATTEMPTS = 5
+REQUEST_TIMEOUT = 45
 
 class PageParser(HTMLParser):
     def __init__(self):
@@ -51,12 +56,37 @@ class PageParser(HTMLParser):
         if self.anchor is not None:
             self.anchor["text"] += data
 
+def download_source():
+    req = Request(SOURCE, headers={
+        "User-Agent": "MiraPOA/1.0 (public-interest civic data; source attribution)",
+        "Accept": "text/html",
+        "Connection": "close",
+    })
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            print(f"Acessando fonte oficial (tentativa {attempt}/{MAX_ATTEMPTS})...")
+            with urlopen(req, timeout=REQUEST_TIMEOUT) as response:
+                if response.status != 200:
+                    raise RuntimeError(f"Fonte oficial retornou HTTP {response.status}")
+                body = response.read()
+                if not body:
+                    raise RuntimeError("A fonte oficial retornou uma resposta vazia.")
+                return body.decode("utf-8", "replace")
+        except HTTPError as exc:
+            if exc.code < 500 or attempt == MAX_ATTEMPTS:
+                raise RuntimeError(f"Fonte oficial retornou HTTP {exc.code}") from exc
+            error = exc
+        except (URLError, TimeoutError, socket.timeout, ConnectionError) as exc:
+            error = exc
+            if attempt == MAX_ATTEMPTS:
+                raise RuntimeError(f"Não foi possível acessar a fonte oficial após {MAX_ATTEMPTS} tentativas: {error}") from exc
+        delay = min(10 * (2 ** (attempt - 1)), 60)
+        print(f"Falha temporária: {error}. Nova tentativa em {delay}s.")
+        time.sleep(delay)
+    raise RuntimeError("Falha inesperada ao consultar a fonte oficial.")
+
 def main():
-    req = Request(SOURCE, headers={"User-Agent": "MiraPOA/1.0 (public-interest civic data; source attribution)", "Accept": "text/html"})
-    with urlopen(req, timeout=30) as response:
-        if response.status != 200:
-            raise RuntimeError(f"Fonte oficial retornou HTTP {response.status}")
-        html = response.read().decode("utf-8", "replace")
+    html = download_source()
     parser = PageParser()
     parser.feed(html)
     if not parser.items:
@@ -72,7 +102,7 @@ def main():
         "notice": "Retrato da página oficial no momento da coleta; não representa histórico completo de mandatos.",
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     print(f"Registros públicos coletados: {len(records)}")
     print("Campos: nome, partido, perfil oficial, seção da lista e substituído (quando indicado).")
 
