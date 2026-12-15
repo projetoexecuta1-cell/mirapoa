@@ -191,3 +191,31 @@ As páginas de consulta não representam integração de dados. A coleta automá
 - Consulta oficial localizada: https://transparencia.camarapoa.rs.gov.br/despesas/gastos_por_favorecido
 - Status: endereço institucional identificado; extração e semântica dos campos ainda precisam ser validadas antes da publicação de valores no MiraPOA.
 - O diagnóstico automático também verificará o acesso e a estrutura dessa página. Não utilizar dados de portais de terceiros para completar a base.
+
+
+## Diagnóstico de conectividade automatizada (15/12/2026)
+
+Execução do workflow “Diagnosticar fontes oficiais de votações e presença”, run 49595473046, commit 0a8297ff486443efcd2561ebb20b014f657689f4, concluída com sucesso na execução do script.
+
+O diagnóstico técnico verificou DNS, conexão TCP na porta 443 e requisição HTTPS para quatro endereços institucionais:
+
+| Fonte | DNS | TCP 443 | HTTP |
+|---|---|---|---|
+| Lista de vereadores (www.camarapoa.rs.gov.br) | Resolvido para 200.169.22.216 | Timeout | Não obtido |
+| Votações (votacoes.camarapoa.rs.gov.br) | Resolvido para 200.169.22.216 | Timeout | Não obtido |
+| Assiduidade (votacoes.camarapoa.rs.gov.br) | Resolvido para 200.169.22.216 | Timeout | Não obtido |
+| Transparência (transparencia.camarapoa.rs.gov.br) | Resolvido para 200.169.22.216 | Timeout | Não obtido |
+
+### Interpretação correta
+
+- A resolução DNS funcionou para todos os endereços.
+- A conexão TCP com a porta HTTPS falhou por timeout em todos os quatro endereços.
+- Não houve resposta HTTP; portanto, não foi possível inspecionar HTML, formulários, links ou exportações nesta execução.
+- Como até o site principal de vereadores falhou no mesmo ambiente, o resultado aponta para uma limitação de conectividade entre o runner do GitHub Actions e o endereço institucional, e não para um problema exclusivo da aplicação de votações.
+- Este diagnóstico não prova que o portal esteja fora do ar para usuários comuns. Também não permite concluir se há bloqueio de rede, firewall, rota, proteção institucional ou indisponibilidade do servidor.
+
+O relatório técnico foi anexado à execução como artefato diagnostico-fontes-oficiais, com retenção de 14 dias.
+
+### Decisão técnica
+
+Não implementar raspagem, API alternativa ou coleta indireta enquanto a conectividade não for restabelecida ou enquanto não houver outro canal oficial validado. Não usar serviços de terceiros para substituir a fonte. Próxima investigação: comparar o acesso pelo navegador do usuário com a execução automatizada e, se o acesso local funcionar, avaliar uma rotina de exportação iniciada pelo usuário ou outra integração oficial permitida, com validação e registro de origem.
