@@ -1,6 +1,10 @@
 name: Atualizar cadastro público de vereadores
 
 on:
+  push:
+    paths:
+      - "scripts/coletar_vereadores.py"
+      - ".github/workflows/probe-fontes.yml"
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
