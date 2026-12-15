@@ -13,11 +13,11 @@ Portal público independente para acompanhamento da atividade da Câmara Municip
 ## Estado real dos módulos
 
 1. **Vereadores:** captura manual identificada com 39 registros da listagem oficial consultada em 15/12/2026. Atualização automática ainda falha por timeout de conexão do executor.
-2. **Projetos e proposições:** amostra de 10 itens da seção “10 Projetos Mais Acessados”; não representa o universo completo e não informa a situação processual integral.
-3. **Comissões:** captura manual de 12 itens visíveis na primeira página oficial em 15/12/2026; não representa o histórico completo.
-4. **Votações nominais:** página e filtros implementados; base não publicada porque o executor não conseguiu acessar a fonte oficial.
-5. **Presença:** página implementada; base não publicada porque a extração oficial ainda não foi validada.
-6. **Despesas:** página própria implementada; não há dados financeiros individualizados publicados no MiraPOA até validação de relatório ou exportação oficial.
+2. **Projetos e proposições:** amostra de 10 itens da seção “10 Projetos Mais Acessados”, todos com links para os respectivos processos oficiais; não representa o universo completo.
+3. **Comissões:** captura manual de 32 registros das duas primeiras páginas oficiais consultadas em 15/12/2026; quatro registros possuem link individual confirmado. Não representa o histórico completo.
+4. **Votações nominais:** página, filtros e acesso ao portal oficial implementados; base não publicada porque a coleta automatizada ainda não conseguiu acessar a fonte oficial.
+5. **Presença:** página, critérios de leitura e acesso ao relatório oficial implementados; base não publicada porque a extração oficial ainda não foi validada.
+6. **Despesas:** página própria e link para consulta oficial de gastos por favorecido implementados; não há dados financeiros individualizados publicados até validar a extração por gabinete e período.
 
 ## Diretrizes de dados e metodologia
 
@@ -37,7 +37,7 @@ Portal público independente para acompanhamento da atividade da Câmara Municip
 
 ## Execução automática
 
-Os workflows em `.github/workflows/` executam testes e sondagens técnicas. O diagnóstico de votações e presença confirmou que o código de diagnóstico executa, mas ambas as páginas do subdomínio de votações expiraram por timeout no ambiente do GitHub Actions. O coletor de vereadores também encontrou timeout.
+Os workflows em `.github/workflows/` executam testes e sondagens técnicas. O diagnóstico técnico foi ampliado para incluir votos, assiduidade e gastos por favorecido. As sondagens anteriores registraram timeout no ambiente do GitHub Actions; isso não prova indisponibilidade dos portais para o público. O relatório técnico é armazenado como artefato da execução.
 
 ## Aviso institucional
 
