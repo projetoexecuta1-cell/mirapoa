@@ -61,7 +61,7 @@ def main():
               "results": {name: inspect(name, url) for name, url in SOURCES.items()}}
     rendered = json.dumps(report, ensure_ascii=False, indent=2)
     with open("diagnostico-fontes.json", "w", encoding="utf-8") as output:
-        output.write(rendered + "\\n")
+        output.write(rendered + "\n")
     print(rendered)
 
 if __name__ == "__main__":
