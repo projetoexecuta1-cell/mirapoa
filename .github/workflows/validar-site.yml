@@ -7,6 +7,8 @@ on:
       - 'data/**'
       - 'tests/**'
       - 'scripts/validate_site.py'
+      - 'scripts/importar_votacao_csv.py'
+      - 'scripts/importar_lote_votacoes.py'
       - '.github/workflows/validar-site.yml'
   pull_request:
   workflow_dispatch:
