@@ -16,7 +16,7 @@ Portal público independente para acompanhamento da atividade da Câmara Municip
 2. **Projetos e proposições:** amostra de 10 itens da seção “10 Projetos Mais Acessados”, todos com links para os respectivos processos oficiais; não representa o universo completo.
 3. **Comissões:** captura manual de 32 registros das duas primeiras páginas oficiais consultadas em 15/12/2026; quatro registros possuem link individual confirmado. Não representa o histórico completo.
 4. **Votações nominais:** primeira amostra importada manualmente de CSV oficial: 35 registros individuais da votação 18983, de 09/12/2026. Não representa o conjunto das votações. A coleta automatizada segue limitada por timeout de conexão no GitHub Actions.
-5. **Presença:** página, critérios de leitura e acesso ao relatório oficial implementados; base não publicada porque a extração oficial ainda não foi validada.
+5. **Presença:** página e fonte oficial de assiduidade identificadas; validador de integridade e modelo mínimo documentados. Base ainda não publicada: a estrutura do relatório real precisa ser inspecionada para preservar as categorias oficiais.
 6. **Despesas:** página própria e link para consulta oficial de gastos por favorecido implementados; não há dados financeiros individualizados publicados até validar a extração por gabinete e período.
 
 ## Diretrizes de dados e metodologia
