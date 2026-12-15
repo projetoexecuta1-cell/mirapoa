@@ -17,7 +17,7 @@ SOURCES = {
     "despesas_gastos_por_favorecido": "https://transparencia.camarapoa.rs.gov.br/despesas/gastos_por_favorecido",
 }
 ALLOWED_HOSTS = {"votacoes.camarapoa.rs.gov.br", "www.camarapoa.rs.gov.br", "camarapoa.rs.gov.br", "transparencia.camarapoa.rs.gov.br"}
-TIMEOUT = 20
+TIMEOUT = 45
 
 class Structure(HTMLParser):
     def __init__(self):
@@ -59,7 +59,10 @@ def inspect(name, url):
 def main():
     report = {"checked_at": datetime.now(timezone.utc).isoformat(), "purpose": "diagnostico_tecnico_sem_coleta_de_dados",
               "results": {name: inspect(name, url) for name, url in SOURCES.items()}}
-    print(json.dumps(report, ensure_ascii=False, indent=2))
+    rendered = json.dumps(report, ensure_ascii=False, indent=2)
+    with open("diagnostico-fontes.json", "w", encoding="utf-8") as output:
+        output.write(rendered + "\\n")
+    print(rendered)
 
 if __name__ == "__main__":
     main()
