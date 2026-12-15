@@ -1,6 +1,10 @@
 name: Diagnosticar fontes oficiais de votações e presença
 
 on:
+  push:
+    paths:
+      - 'scripts/probe_votacoes_presenca.py'
+      - '.github/workflows/diagnostico-fontes-legislativas.yml'
   workflow_dispatch:
   schedule:
     - cron: "23 12 * * 1"
