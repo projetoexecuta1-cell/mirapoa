@@ -15,7 +15,7 @@ Portal público independente para acompanhamento da atividade da Câmara Municip
 1. **Vereadores:** captura manual identificada com 39 registros da listagem oficial consultada em 15/12/2026. Atualização automática ainda falha por timeout de conexão do executor.
 2. **Projetos e proposições:** amostra de 10 itens da seção “10 Projetos Mais Acessados”, todos com links para os respectivos processos oficiais; não representa o universo completo.
 3. **Comissões:** captura manual de 32 registros das duas primeiras páginas oficiais consultadas em 15/12/2026; quatro registros possuem link individual confirmado. Não representa o histórico completo.
-4. **Votações nominais:** página, filtros e acesso ao portal oficial implementados; base não publicada porque a coleta automatizada ainda não conseguiu acessar a fonte oficial.
+4. **Votações nominais:** primeira amostra importada manualmente de CSV oficial: 35 registros individuais da votação 18983, de 09/12/2026. Não representa o conjunto das votações. A coleta automatizada segue limitada por timeout de conexão no GitHub Actions.
 5. **Presença:** página, critérios de leitura e acesso ao relatório oficial implementados; base não publicada porque a extração oficial ainda não foi validada.
 6. **Despesas:** página própria e link para consulta oficial de gastos por favorecido implementados; não há dados financeiros individualizados publicados até validar a extração por gabinete e período.
 
@@ -42,3 +42,14 @@ Os workflows em `.github/workflows/` executam testes e sondagens técnicas. O di
 ## Aviso institucional
 
 O MiraPOA é uma iniciativa popular independente, sem qualquer vínculo institucional, administrativo ou político com a Câmara Municipal de Porto Alegre ou com a Prefeitura Municipal de Porto Alegre.
+
+
+## Importação de votações nominais por CSV
+
+O portal oficial disponibiliza exportação CSV na página de detalhes de cada votação nominal. Para importar vários arquivos, salve-os em uma pasta com o ID no nome, por exemplo `votacao_18983.csv`, e execute:
+
+```bash
+python scripts/importar_lote_votacoes.py ./csv-votacoes --existing data/votacoes.json --collected-at 2026-12-15 --output data/votacoes.json
+```
+
+O importador valida o cabeçalho, preserva as categorias oficiais de voto, agrega os registros e interrompe a operação diante de conflito entre registros do mesmo parlamentar na mesma votação. O arquivo existente é usado como base de comparação e deduplicação. A cobertura publicada depende dos CSVs efetivamente exportados; não é uma coleta automática das 8.906 votações.
