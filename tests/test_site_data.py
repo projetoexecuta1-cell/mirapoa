@@ -13,6 +13,33 @@ def load(name):
     return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
 
 class PublicDataTests(unittest.TestCase):
+
+    def test_public_bases_do_not_contain_sensitive_contact_fields(self):
+        forbidden = {"cpf", "rg", "email", "e_mail", "telefone", "celular",
+                     "endereco_residencial", "dados_bancarios", "matricula"}
+        def walk(value, path="root"):
+            if isinstance(value, dict):
+                for key, child in value.items():
+                    self.assertNotIn(key.lower(), forbidden, f"campo sensível em {path}.{key}")
+                    walk(child, f"{path}.{key}")
+            elif isinstance(value, list):
+                for index, child in enumerate(value):
+                    walk(child, f"{path}[{index}]")
+        for name in ("vereadores.json", "projetos.json", "comissoes.json"):
+            with self.subTest(base=name):
+                walk(load(name))
+
+    def test_base_metadata_is_present_and_source_is_official(self):
+        for name in ("vereadores.json", "projetos.json", "comissoes.json"):
+            with self.subTest(base=name):
+                data = load(name)
+                self.assertTrue(data.get("source"), name)
+                self.assertTrue(data.get("collected_at"), name)
+                parsed = urlparse(data["source"])
+                self.assertEqual(parsed.scheme, "https")
+                self.assertIn(parsed.hostname, ALLOWED)
+                self.assertGreater(len(data.get("period", "")), 10)
+
     def test_projects_have_official_process_links(self):
         data = load("projetos.json")
         self.assertEqual(data["count"], len(data["records"]))
