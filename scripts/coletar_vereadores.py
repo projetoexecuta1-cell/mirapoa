@@ -13,7 +13,7 @@ import time
 SOURCE = "https://www.camarapoa.rs.gov.br/vereadores"
 OUTPUT = Path("data/vereadores.json")
 PROFILE = re.compile(r"^/vereadores/[a-z0-9-]+/?$", re.I)
-RECORD = re.compile(r"^(.*?)\\s*\\(([^()]*)\\)\\s*(?:Substituindo\\s+(.*))?$", re.I)
+RECORD = re.compile(r"^(.*?)\s*\(([^()]*)\)\s*(?:Substituindo\s+(.*))?$", re.I)
 MAX_ATTEMPTS = 5
 REQUEST_TIMEOUT = 45
 
