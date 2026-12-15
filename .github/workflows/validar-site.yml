@@ -1,0 +1,23 @@
+name: Validar site e integridade dos dados
+
+on:
+  push:
+    paths:
+      - '*.html'
+      - 'data/**'
+      - 'scripts/validate_site.py'
+      - '.github/workflows/validar-site.yml'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validar páginas, links locais e bases
+        run: python scripts/validate_site.py
