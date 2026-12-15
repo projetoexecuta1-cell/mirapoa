@@ -9,7 +9,10 @@
       "party": "PT",
       "list_section": "lista_principal",
       "replacing": null,
-      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
+      "profile_url": "https://www.camarapoa.rs.gov.br/vereadores/aldacir-oliboni",
+      "photo_url": "https://www.camarapoa.rs.gov.br/site/vereadores/197/thumb/aldacir_oliboni.jpg",
+      "photo_source": "Perfil oficial da Câmara Municipal de Porto Alegre",
+      "photo_verified": true
     },
     {
       "name": "Alexandre Bublitz",
@@ -278,5 +281,5 @@
       "profile_url": "https://www.camarapoa.rs.gov.br/vereadores"
     }
   ],
-  "notice": "Retrato da página oficial consultada em 15/12/2026. Os links direcionam à listagem oficial; não representa histórico completo de mandatos. Atualização automática depende de conectividade do executor com o domínio oficial."
+  "notice": "Retrato da listagem oficial consultada em 15/12/2026. Fotografias só são exibidas quando a URL da imagem foi confirmada em perfil individual oficial. Registros sem imagem verificada permanecem sem fotografia."
 }
