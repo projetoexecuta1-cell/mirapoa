@@ -15,9 +15,17 @@ permissions:
 jobs:
   diagnostico:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 4
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
       - name: Verificar estrutura das fontes oficiais
         run: python scripts/probe_votacoes_presenca.py
+      - name: Guardar relatório técnico do diagnóstico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-fontes-oficiais
+          path: diagnostico-fontes.json
+          if-no-files-found: warn
+          retention-days: 14
