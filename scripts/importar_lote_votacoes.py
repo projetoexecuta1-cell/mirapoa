@@ -30,9 +30,14 @@ def merge_csv_directory(directory, existing=None, collected_at=None):
         for record in parsed["records"]:
             key = (str(voting_id), record["legislator"].casefold())
             previous = by_key.get(key)
-            if previous and previous != record:
-                raise ValueError(f"Conflito para votação {voting_id}, parlamentar {record['legislator']}")
-            by_key[key] = record
+            if previous:
+                mismatches = [field for field, value in record.items()
+                              if field in previous and previous[field] != value]
+                if mismatches:
+                    raise ValueError(f"Conflito para votação {voting_id}, parlamentar {record['legislator']}: {', '.join(mismatches)}")
+                # Mantém campos complementares já validados na base existente.
+            else:
+                by_key[key] = record
     records = sorted(by_key.values(), key=lambda r: (r["date"], int(r["voting_id"]), r["legislator"].casefold()), reverse=True)
     ids = sorted({str(r["voting_id"]) for r in records}, key=int)
     return {
