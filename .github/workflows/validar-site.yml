@@ -9,6 +9,7 @@ on:
       - 'scripts/validate_site.py'
       - 'scripts/importar_votacao_csv.py'
       - 'scripts/importar_lote_votacoes.py'
+      - 'scripts/validar_presenca.py'
       - '.github/workflows/validar-site.yml'
   pull_request:
   workflow_dispatch:
