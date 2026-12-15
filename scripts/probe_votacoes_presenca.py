@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Diagnostica acessibilidade e estrutura das fontes oficiais de votos e assiduidade.
+"""Diagnostica acessibilidade e estrutura das fontes oficiais de votos, assiduidade e despesas.
 
 Não coleta nem publica dados parlamentares. Registra somente metadados técnicos
 (status HTTP, tipo de conteúdo, links e formulários do próprio domínio oficial).
@@ -14,8 +14,9 @@ from datetime import datetime, timezone
 SOURCES = {
     "votacoes": "https://votacoes.camarapoa.rs.gov.br/votacoes",
     "assiduidade_exemplo": "https://votacoes.camarapoa.rs.gov.br/assiduidades?sessao_plenaria_id=84817",
+    "despesas_gastos_por_favorecido": "https://transparencia.camarapoa.rs.gov.br/despesas/gastos_por_favorecido",
 }
-ALLOWED_HOSTS = {"votacoes.camarapoa.rs.gov.br", "www.camarapoa.rs.gov.br", "camarapoa.rs.gov.br"}
+ALLOWED_HOSTS = {"votacoes.camarapoa.rs.gov.br", "www.camarapoa.rs.gov.br", "camarapoa.rs.gov.br", "transparencia.camarapoa.rs.gov.br"}
 TIMEOUT = 20
 
 class Structure(HTMLParser):
