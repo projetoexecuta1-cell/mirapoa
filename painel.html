@@ -40,7 +40,7 @@ footer{background:white;border-top:1px solid var(--line);padding:25px 0;color:va
 <footer><div class="wrap"><div class="legal">O MiraPOA é uma iniciativa popular independente, sem qualquer vínculo institucional, administrativo ou político com a Câmara Municipal de Porto Alegre ou com a Prefeitura Municipal de Porto Alegre. Dados serão publicados com fonte, período e data de coleta, respeitando a minimização de dados pessoais.</div></div></footer>
 <script>
 const filter=document.getElementById('filter'),modules=[...document.querySelectorAll('.module')];
-filter.addEventListener('input',()=>{const q=filter.value.trim().toLocaleLowerCase('pt-BR');modules.forEach(m=>{m.hidden=!m.dataset.search.includes(q)&&!m.innerText.toLocaleLowerCase('pt-BR').includes(q)})});
+function applyFilter(){const q=filter.value.trim().toLocaleLowerCase('pt-BR');modules.forEach(m=>{m.hidden=!m.dataset.search.includes(q)&&!m.innerText.toLocaleLowerCase('pt-BR').includes(q)})}\nfilter.addEventListener('input',applyFilter);\nconst initialQuery=new URLSearchParams(window.location.search).get('busca');if(initialQuery){filter.value=initialQuery;applyFilter();}
 const links=[...document.querySelectorAll('.side a')];const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}})},{rootMargin:'-20% 0px -65% 0px'});modules.forEach(m=>observer.observe(m));
 </script>
 </body></html>
