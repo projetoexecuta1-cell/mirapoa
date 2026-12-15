@@ -55,7 +55,7 @@ def main():
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
     data = merge_csv_directory(args.directory, args.existing, args.collected_at)
-    Path(args.output).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    Path(args.output).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Consolidados {data['count']} votos de {data['voting_count']} votação(ões).")
 
 if __name__ == "__main__":
