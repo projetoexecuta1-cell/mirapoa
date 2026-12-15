@@ -219,3 +219,23 @@ O relatório técnico foi anexado à execução como artefato diagnostico-fontes
 ### Decisão técnica
 
 Não implementar raspagem, API alternativa ou coleta indireta enquanto a conectividade não for restabelecida ou enquanto não houver outro canal oficial validado. Não usar serviços de terceiros para substituir a fonte. Próxima investigação: comparar o acesso pelo navegador do usuário com a execução automatizada e, se o acesso local funcionar, avaliar uma rotina de exportação iniciada pelo usuário ou outra integração oficial permitida, com validação e registro de origem.
+
+
+## Presença e comparecimento — preparação da validação de dados (15/12/2026)
+
+Fonte institucional identificada: `https://votacoes.camarapoa.rs.gov.br/assiduidades?sessao_plenaria_id=84817`. O detalhe de uma votação nominal também apresenta o link “Ver registros de presença e comparecimento na sessão plenária”. A consulta automatizada pelo GitHub Actions não conseguiu estabelecer conexão HTTPS com o subdomínio institucional; isso não demonstra indisponibilidade para o público.
+
+### Modelo mínimo previsto para cada registro
+
+- `session_id`: identificador da sessão no sistema oficial;
+- `session_date`: data da sessão;
+- `session`: denominação oficial da sessão;
+- `parliamentarian`: nome como publicado no relatório;
+- `status`: texto de comparecimento tal como publicado, sem converter categorias;
+- `report_url`: URL do relatório institucional.
+
+Metadados da base: `source`, `collected_at`, `collection_method` e `period`.
+
+Foi criado `scripts/validar_presenca.py` e seus testes em `tests/test_validar_presenca.py`. O validador exige URL institucional HTTPS, datas ISO, campos mínimos e unicidade de parlamentar por sessão. Não impõe categorias presumidas de presença: o valor de `status` deve preservar o texto oficial. Não infere presença ou falta a partir de votos, pronunciamentos ou ausência de registro.
+
+**Limitação atual:** ainda não foi possível inspecionar a estrutura do relatório de assiduidade pelo ambiente de execução. Portanto, `data/presenca.json` permanece ausente e nenhum registro de presença foi publicado. Antes de construir um importador específico, é necessário validar um relatório real e verificar se existe exportação CSV ou PDF, bem como o significado exato das categorias exibidas.
