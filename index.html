@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eaf5ff">
+<meta name="description" content="MiraPOA — iniciativa popular independente de acompanhamento da atividade legislativa de Porto Alegre.">
+<title>MiraPOA | A Câmara sob o olhar do cidadão</title>
+<style>
+:root{--blue:#1676c5;--blue2:#0e5c9c;--sky:#eaf5ff;--sky2:#d7ecff;--ink:#173b59;--muted:#637d91;--line:#dce8f1;--white:#fff;--bg:#f5f9fc;--green:#16845b;--shadow:0 8px 28px rgba(28,86,130,.08);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1180px,calc(100% - 36px));margin:auto}
+header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}.top{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:1.35rem;letter-spacing:-.04em;color:var(--blue2)}.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(145deg,#238bd8,#0e5c9c);display:grid;place-items:center;color:white;font-size:21px;box-shadow:0 5px 13px #1676c533}.nav{display:flex;gap:6px;align-items:center}.nav a{padding:9px 12px;border-radius:10px;color:#48657b;font-size:.9rem;font-weight:650}.nav a:hover,.nav a.active{background:var(--sky);color:var(--blue2)}.menu{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 11px;color:var(--blue2)}
+.hero{padding:56px 0 34px;background:radial-gradient(ellipse at 85% 0%,#d7edff 0,transparent 45%),linear-gradient(180deg,#eaf5ff,#f5f9fc)}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue2);font-weight:750;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:#e5a12a}.hero h1{font-size:clamp(2.25rem,5vw,4.1rem);line-height:1.05;letter-spacing:-.055em;margin:14px 0;color:#124b78;max-width:720px}.hero p{font-size:1.08rem;color:#547187;max-width:650px;margin:0 0 24px}.search{display:flex;gap:9px;max-width:620px}.search input{flex:1;min-width:0;border:1px solid #c9deed;background:white;border-radius:12px;padding:14px 16px;outline:none}.search input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1676c51a}.btn{border:0;border-radius:12px;padding:13px 18px;background:var(--blue);color:white;font-weight:750;cursor:pointer}.btn:hover{background:var(--blue2)}.hero-card{background:#fff;border:1px solid #d8e9f6;border-radius:22px;padding:23px;box-shadow:var(--shadow)}.hero-card strong{display:block;font-size:1.04rem;margin-bottom:7px}.hero-card p{font-size:.9rem;margin:0;color:var(--muted)}.status{display:flex;align-items:center;gap:9px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}.status b{color:#a36b13}
+main{padding:26px 0 64px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:18px 0}.section-head h2{font-size:1.45rem;letter-spacing:-.03em;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:.9rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);min-height:158px;transition:.18s}.tile:hover{transform:translateY(-3px);border-color:#b6d8f1}.tile .ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:var(--sky);color:var(--blue);font-size:21px;margin-bottom:14px}.tile h3{margin:0 0 5px;font-size:1.02rem}.tile p{margin:0;color:var(--muted);font-size:.88rem}.tile .soon{display:inline-block;margin-top:13px;font-size:.72rem;font-weight:750;color:#8b6a27;background:#fff6df;padding:4px 8px;border-radius:20px}
+.notice{margin-top:24px;border:1px solid #cfe3f3;background:#f0f8ff;border-radius:16px;padding:18px 20px;display:flex;gap:13px;align-items:flex-start}.notice .info{font-size:20px;color:var(--blue)}.notice p{margin:0;color:#496b84;font-size:.9rem}.notice strong{color:#174c78}
+.panel{margin-top:32px;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}.panel h2{margin:0 0 7px;font-size:1.3rem}.panel>p{margin:0;color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.step{padding:15px;border-radius:13px;background:#f7fbfe;border:1px solid #e5eef5}.step b{display:block;color:var(--blue2);margin-bottom:4px}.step span{font-size:.85rem;color:var(--muted)}
+footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 24px}.foot{display:grid;grid-template-columns:1fr 1.4fr;gap:30px}.foot-brand{font-size:1.15rem;font-weight:850;color:var(--blue2)}.foot p{margin:7px 0 0;color:var(--muted);font-size:.86rem}.disclaimer{border-left:3px solid #79b9e8;padding-left:16px}.disclaimer strong{font-size:.84rem}.disclaimer p{font-size:.84rem}.copy{border-top:1px solid var(--line);margin-top:23px;padding-top:16px;color:#8296a6;font-size:.78rem;display:flex;justify-content:space-between;gap:10px}
+@media(max-width:850px){.nav{display:none;position:absolute;top:75px;left:0;right:0;background:white;padding:12px 18px 18px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.nav.open{display:flex}.nav a{padding:12px}.menu{display:block}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:520px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1180px)}.top{height:66px}.nav{top:65px}.hero{padding:38px 0 24px}.hero h1{font-size:2.55rem}.hero p{font-size:1rem}.search{flex-direction:column}.search .btn{width:100%}.grid{grid-template-columns:1fr 1fr;gap:10px}.tile{padding:15px;min-height:165px}.tile h3{font-size:.93rem}.tile p{font-size:.8rem}.tile .ico{width:37px;height:37px}.section-head{align-items:start;flex-direction:column}.panel{padding:18px}.steps{grid-template-columns:1fr}.foot{grid-template-columns:1fr;gap:18px}.copy{flex-direction:column}}
+@media(max-width:370px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#" aria-label="MiraPOA início"><span class="logo">◎</span><span>MiraPOA</span></a>
+<nav class="nav" id="nav" aria-label="Navegação principal">
+<a class="active" href="#inicio">Início</a><a href="#acompanhe">Acompanhe</a><a href="#metodologia">Como funciona</a><a href="#sobre">Sobre</a>
+</nav>
+<button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+</div></header>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+<div><span class="eyebrow"><span class="dot"></span> Transparência cidadã independente</span>
+<h1>A Câmara de Porto Alegre sob o olhar do cidadão.</h1>
+<p>Acompanhe o trabalho dos vereadores: projetos, votações, presença, despesas e atividades legislativas em um só lugar.</p>
+<form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Pesquise vereador, partido ou assunto" aria-label="Pesquisar"><button class="btn" type="submit">Pesquisar</button></form>
+</div>
+<aside class="hero-card"><strong>Informação pública. Consulta simples. Cidadania ativa.</strong><p>O MiraPOA organiza informações de interesse público para facilitar o acompanhamento do Legislativo municipal.</p><div class="status"><span class="dot"></span><span><b>Integração de dados em implantação</b><br>Os dados serão publicados após validação das fontes.</span></div></aside>
+</div></section>
+<main class="wrap">
+<section id="acompanhe"><div class="section-head"><div><h2>O que você pode acompanhar</h2><p>Áreas de consulta do trabalho legislativo municipal.</p></div></div>
+<div class="grid">
+<a class="tile" href="#dados"><div class="ico">♙</div><h3>Vereadores</h3><p>Identificação parlamentar, partido, mandato e atuação.</p><span class="soon">Em implantação</span></a>
+<a class="tile" href="#dados"><div class="ico">▤</div><h3>Projetos de lei</h3><p>Autoria, tramitação, situação e histórico das matérias.</p><span class="soon">Em implantação</span></a>
+<a class="tile" href="#dados"><div class="ico">✓</div><h3>Votações individuais</h3><p>Como cada parlamentar votou e qual matéria foi apreciada.</p><span class="soon">Em implantação</span></a>
+<a class="tile" href="#dados"><div class="ico">▦</div><h3>Presença nas sessões</h3><p>Registros de presença e ausências conforme fonte oficial.</p><span class="soon">Em implantação</span></a>
+<a class="tile" href="#dados"><div class="ico">R$</div><h3>Despesas de gabinete</h3><p>Gastos oficiais, detalhamento e evolução por período.</p><span class="soon">Em implantação</span></a>
+<a class="tile" href="#dados"><div class="ico">▥</div><h3>Comissões e requerimentos</h3><p>Composição, reuniões, requerimentos e encaminhamentos.</p><span class="soon">Em implantação</span></a>
+</div></section>
+<div class="notice" id="dados"><span class="info">ⓘ</span><p><strong>Compromisso com a precisão:</strong> este portal está em fase inicial de desenvolvimento. Nenhum indicador demonstrativo será apresentado como dado real. Cada informação será acompanhada de fonte, período de referência e data de atualização. Quando um dado não estiver disponível, isso será informado claramente.</p></div>
+<section class="panel" id="metodologia"><h2>Como o MiraPOA trabalha</h2><p>O objetivo é transformar registros públicos em informação acessível, verificável e compreensível.</p><div class="steps"><div class="step"><b>1. Coleta</b><span>Busca de informações em fontes oficiais e documentos públicos.</span></div><div class="step"><b>2. Validação</b><span>Conferência de origem, período, integridade e contexto dos registros.</span></div><div class="step"><b>3. Publicação</b><span>Apresentação organizada, com histórico e indicação das fontes.</span></div></div></section>
+<section class="panel" id="sobre"><h2>Sobre o MiraPOA</h2><p>Uma iniciativa popular independente para ampliar o acesso da população às informações sobre a atividade da Câmara Municipal de Porto Alegre.</p></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><div class="foot-brand">MiraPOA</div><p>A Câmara sob o olhar do cidadão.</p></div><div class="disclaimer"><strong>Aviso institucional</strong><p>O MiraPOA é uma iniciativa popular independente, sem qualquer vínculo institucional, administrativo ou político com a Câmara Municipal de Porto Alegre ou com a Prefeitura Municipal de Porto Alegre.</p><p>As informações serão organizadas a partir de fontes públicas identificadas. A publicação de dados respeitará a privacidade, sem exposição de documentos pessoais, contatos privados ou informações pessoais desnecessárias.</p></div></div><div class="copy"><span>© <span id="year"></span> MiraPOA — Todos os direitos reservados.</span><span>Transparência pública • Independência • Privacidade</span></div></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'✕':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('searchInput').value.trim();if(q)alert('A pesquisa será ativada quando a base oficial de dados estiver integrada.');});
+</script>
+</body></html>
