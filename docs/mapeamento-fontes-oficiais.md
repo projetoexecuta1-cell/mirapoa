@@ -123,3 +123,44 @@ A tela apresenta cabeçalhos para votação (data, título, sim, não, abstenç�
 - Testar paginação e filtros das listas de vereadores e processos.
 - Mapear a fonte oficial de presença por sessão; não usar pronunciamento como substituto de presença.
 - Identificar exportações oficiais de despesas no Portal Transparência.
+
+
+## Validação de votações nominais e comparecimento (14/12/2026)
+
+### Portal de votações — lista e filtros
+URL: https://votacoes.camarapoa.rs.gov.br/votacoes
+
+A página oficial apresenta:
+- lista de votações com data, título da proposição, totais de Sim/Não/Abstenções e resultado;
+- filtros “Todas”, “Nominais” e “Simbólicas”;
+- navegação por páginas;
+- acesso ao detalhe de cada votação.
+
+A própria página informa expressamente que as votações não são atualizadas em tempo real. O portal exibiu registros recentes de dezembro de 2026, mas o MiraPOA deverá registrar a data de coleta e nunca prometer atualização em tempo real.
+
+### Detalhe de votação nominal
+Exemplo validado: https://votacoes.camarapoa.rs.gov.br/votacoes/18987
+
+O detalhe apresenta sessão, proposição, ementa, autoria, tipo de votação, totais, resultado, horários de início/fim e uma tabela nominal com vereador, partido e voto. A amostra incluiu valores como “Sim”, “Não”, “Não votou”, “Justificado” e “Representação externa”. Esses estados precisam ser preservados como categorias distintas; não converter “Não votou” em voto “Não”, nem converter justificativa/representação em ausência.
+
+A página oferece exportação CSV. O coletor deverá verificar se a exportação corresponde ao mesmo registro e validar o cabeçalho antes de processá-la.
+
+### Presença e comparecimento por sessão
+URL de exemplo: https://votacoes.camarapoa.rs.gov.br/assiduidades?sessao_plenaria_id=84817
+
+No detalhe de votação foi encontrado um link explícito “Ver registros de presença e comparecimento na sessão plenária”. A rota de comparecimento lista vereador, partido e situação, e oferece um relatório para download. Na amostra consultada, a página indicou data/hora de geração do relatório (11/12/2026 01h17min25s), enquanto o registro referia-se à sessão de 09/12/2026.
+
+**Conclusão:** há uma fonte oficial direta para comparecimento por sessão, independente de pronunciamentos. O coletor deve armazenar separadamente a data da sessão e a data/hora de geração do relatório. Não assumir que a listagem é atualizada imediatamente após cada sessão. A rota de exemplo usa um identificador de sessão na query string; descobrir esse identificador por navegação oficial, sem adivinhar ou fabricar IDs.
+
+### Limites e cautelas
+1. A presença em sessão e a participação em uma votação são dimensões diferentes. Um vereador pode estar presente e não votar em determinada matéria.
+2. A tabela de votos pode conter “Não votou”, “Justificado” e “Representação externa”; não reduzir esses estados a Sim/Não.
+3. Uma votação simbólica não deve ser representada como votação nominal individual.
+4. Os dados observados comprovam disponibilidade de registros nominais e de comparecimento em exemplos concretos, mas ainda falta testar paginação integral, exportações CSV, cobertura histórica e estabilidade das rotas.
+5. O portal de votações declara que não atualiza em tempo real.
+
+### Situação revisada dos módulos
+- **Votações nominais:** fonte e estrutura individual validadas em exemplo real; falta teste de cobertura/paginação e CSV.
+- **Presença/comparecimento:** fonte oficial por sessão localizada e validada em exemplo; falta teste de cobertura histórica e momento de atualização.
+- **Despesas:** ainda sem rota/relatório de dados financeiros confirmados; continuar investigação dentro do Portal Transparência oficial.
+- **Integração automática:** não iniciar até concluir os testes de cobertura, exportação, estabilidade e sanitização.
