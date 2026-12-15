@@ -4,34 +4,40 @@
 
 Portal público independente para acompanhamento da atividade da Câmara Municipal de Porto Alegre.
 
-## Estado do projeto
+## Publicação
 
-Versão inicial responsiva publicada, com páginas de consulta para vereadores, votações, proposições, presença e comissões. A base inicial de vereadores é uma captura manual identificada da listagem oficial. A coleta automática ainda enfrenta timeout de conexão com o domínio da Câmara. As demais bases não serão preenchidas até validação da extração oficial.
+- Site: https://projetoexecuta1-cell.github.io/mirapoa/
+- Painel: https://projetoexecuta1-cell.github.io/mirapoa/painel.html
+- Repositório: https://github.com/projetoexecuta1-cell/mirapoa
 
-## Diretrizes
+## Estado real dos módulos
 
-- Interface responsiva para computador, tablet e celular.
-- Identidade visual em azul-claro, azul institucional e branco.
-- Consulta pública sem cadastro.
-- Atualização planejada a cada 6 horas, condicionada à disponibilidade das fontes.
-- Indicação de fonte, período e data da coleta.
-- Não coletar nem publicar CPF, RG, documentos, telefones privados, endereços residenciais ou dados pessoais desnecessários.
-- Preservar histórico de mandatos, titulares e suplentes com seus períodos de exercício.
-- Distinguir projetos, indicações, requerimentos, emendas e tipos de votação.
-- Não inferir que uma solicitação foi atendida apenas porque foi protocolada.
+1. **Vereadores:** captura manual identificada com 39 registros da listagem oficial consultada em 15/12/2026. Atualização automática ainda falha por timeout de conexão do executor.
+2. **Projetos e proposições:** amostra de 10 itens da seção “10 Projetos Mais Acessados”; não representa o universo completo e não informa a situação processual integral.
+3. **Comissões:** captura manual de 12 itens visíveis na primeira página oficial em 15/12/2026; não representa o histórico completo.
+4. **Votações nominais:** página e filtros implementados; base não publicada porque o executor não conseguiu acessar a fonte oficial.
+5. **Presença:** página implementada; base não publicada porque a extração oficial ainda não foi validada.
+6. **Despesas:** página própria implementada; não há dados financeiros individualizados publicados no MiraPOA até validação de relatório ou exportação oficial.
 
-## Módulos planejados
+## Diretrizes de dados e metodologia
 
-1. Vereadores — página de consulta e captura inicial publicada; atualização automática pendente.
-2. Projetos e proposições — página de consulta criada; integração pendente.
-3. Votações nominais — página de consulta criada; integração pendente.
-4. Presença nas sessões — página de consulta criada; integração pendente.
-5. Despesas e gastos de gabinete — fonte em investigação.
-6. Comissões e reuniões — página de consulta criada; integração pendente.
+- Fonte exclusiva para dados parlamentares e financeiros: Câmara Municipal de Porto Alegre e seus subdomínios institucionais.
+- Não utilizar fontes externas para completar dados sem autorização expressa.
+- Cada base deve identificar URL de origem, data da coleta, período coberto, método e limitações.
+- Não preencher ausência de informação com zero.
+- Não confundir voto contrário a emenda com voto contrário ao projeto.
+- Não converter votação simbólica em votos individuais.
+- Manter “Não votou”, “Justificado” e “Representação externa” distintos de “Não”.
+- Não inferir presença por pronunciamento ou participação em votação.
+- Não confundir pauta publicada com reunião realizada.
+- Não confundir previsão orçamentária com despesa executada ou paga.
+- Não expor CPF, RG, telefone privado, endereço residencial, dados bancários ou documentos pessoais.
+- Preservar tipos oficiais de proposição (PLL, PLCL, PLCE, REQ, IND, PR, PELO etc.).
+- Não afirmar atualização em tempo real. A frequência planejada depende de conectividade e validação das fontes.
 
-## Fontes
+## Execução automática
 
-Fonte exclusiva para dados: Câmara Municipal de Porto Alegre e subdomínios institucionais. Nenhum dado externo será incorporado sem autorização expressa. Cada módulo deverá documentar a fonte e as limitações dos dados. A disponibilidade de uma API ou arquivo será testada antes de automatizar a coleta.
+Os workflows em `.github/workflows/` executam testes e sondagens técnicas. O diagnóstico de votações e presença confirmou que o código de diagnóstico executa, mas ambas as páginas do subdomínio de votações expiraram por timeout no ambiente do GitHub Actions. O coletor de vereadores também encontrou timeout.
 
 ## Aviso institucional
 
