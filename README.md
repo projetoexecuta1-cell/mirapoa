@@ -6,7 +6,7 @@ Portal público independente para acompanhamento da atividade da Câmara Municip
 
 ## Estado do projeto
 
-Primeira versão visual responsiva publicada como base de desenvolvimento. A integração com dados oficiais ainda não foi concluída. O site não apresenta números fictícios nem trata dados ausentes como zero.
+Versão inicial responsiva publicada, com páginas de consulta para vereadores, votações, proposições, presença e comissões. A base inicial de vereadores é uma captura manual identificada da listagem oficial. A coleta automática ainda enfrenta timeout de conexão com o domínio da Câmara. As demais bases não serão preenchidas até validação da extração oficial.
 
 ## Diretrizes
 
@@ -22,16 +22,16 @@ Primeira versão visual responsiva publicada como base de desenvolvimento. A int
 
 ## Módulos planejados
 
-1. Vereadores
-2. Projetos de lei e tramitação
-3. Votações nominais
-4. Presença nas sessões
-5. Despesas e gastos de gabinete
-6. Comissões e requerimentos
+1. Vereadores — página de consulta e captura inicial publicada; atualização automática pendente.
+2. Projetos e proposições — página de consulta criada; integração pendente.
+3. Votações nominais — página de consulta criada; integração pendente.
+4. Presença nas sessões — página de consulta criada; integração pendente.
+5. Despesas e gastos de gabinete — fonte em investigação.
+6. Comissões e reuniões — página de consulta criada; integração pendente.
 
 ## Fontes
 
-A prioridade será a Câmara Municipal de Porto Alegre e outras fontes públicas oficiais. Cada módulo deverá documentar a fonte e as limitações dos dados. A disponibilidade de uma API ou arquivo será testada antes de automatizar a coleta.
+Fonte exclusiva para dados: Câmara Municipal de Porto Alegre e subdomínios institucionais. Nenhum dado externo será incorporado sem autorização expressa. Cada módulo deverá documentar a fonte e as limitações dos dados. A disponibilidade de uma API ou arquivo será testada antes de automatizar a coleta.
 
 ## Aviso institucional
 
