@@ -1,0 +1,19 @@
+name: Verificar fonte oficial de vereadores
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+      - name: Verificar disponibilidade e estrutura da API
+        run: python3 scripts/probe_vereadores.py
