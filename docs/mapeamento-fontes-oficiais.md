@@ -164,3 +164,23 @@ No detalhe de votação foi encontrado um link explícito “Ver registros de pr
 - **Presença/comparecimento:** fonte oficial por sessão localizada e validada em exemplo; falta teste de cobertura histórica e momento de atualização.
 - **Despesas:** ainda sem rota/relatório de dados financeiros confirmados; continuar investigação dentro do Portal Transparência oficial.
 - **Integração automática:** não iniciar até concluir os testes de cobertura, exportação, estabilidade e sanitização.
+
+
+## Atualização técnica do MiraPOA (15/12/2026)
+
+### Cadastro de vereadores
+- A captura inicial publicada em `data/vereadores.json` contém 39 registros conforme a listagem oficial consultada, identificada como captura manual e datada.
+- A rotina automática em `scripts/coletar_vereadores.py` recebeu tentativas progressivas de conexão e timeout ampliado.
+- Foi corrigida a expressão regular que interpreta nome, partido e indicação de substituição. Antes da correção, as barras invertidas duplicadas impediam a identificação correta de espaços e parênteses.
+- Foram adicionados testes automatizados para nome/partido/substituição, seção de licença e descarte de links não reconhecidos. A execução no GitHub Actions confirmou os testes como sucesso.
+- A coleta real ainda falha por timeout ao conectar ao domínio oficial; a captura manual não deve ser confundida com atualização automática.
+
+### Páginas de consulta criadas
+- `vereadores.html`: cadastro inicial e filtros.
+- `votacoes.html`: estrutura de consulta de votos individuais; sem registros até integração.
+- `projetos.html`: estrutura de consulta de proposições; sem registros até integração.
+- `presenca.html`: estrutura de consulta de comparecimento; sem registros até integração.
+- `comissoes.html`: estrutura de consulta de reuniões; sem registros até integração.
+- `painel.html`: navegação para os módulos e fontes oficiais.
+
+As páginas de consulta não representam integração de dados. A coleta automática de cada módulo depende de validação de conectividade, paginação, campos, período e cobertura da fonte oficial.
